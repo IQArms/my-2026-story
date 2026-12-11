@@ -1,0 +1,1 @@
+export const theme = { background:'#111318', foreground:'#F5F5F0', muted:'#9b9da7', accents:{ proteus:'#31c7ff', iqarms:'#4f7cff', anvurm:'#2ed8c3', smallies:'#a7e85e', airbo:'#9a7cff', engine:'#54e4ff', handshake:'#4fe3a4' } };
